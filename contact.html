@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact Us — Kelowna Vapes</title>
-<meta name="description" content="Get in touch with Kelowna Vapes. Questions about stock, hours, or pickup orders at our Harvey Ave or Ross Road locations.">
+<meta name="description" content="Get in touch with Kelowna Vapes. Questions about stock, hours, or pickup orders at our Harvey Ave, Downtown Kelowna (Pandosy St), or Ross Road locations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -126,6 +126,7 @@
           <label for="location">Preferred Location</label>
           <select id="location" name="location" class="form-control">
             <option value="Harvey Ave (Kelowna)">Harvey Ave (Kelowna)</option>
+            <option value="Pandosy St (Downtown Kelowna)">Pandosy St (Downtown Kelowna)</option>
             <option value="Ross Rd (West Kelowna)">Ross Rd (West Kelowna)</option>
             <option value="General Inquiry">General Inquiry</option>
           </select>
@@ -142,6 +143,12 @@
         <div class="location-card">
           <h3>Kelowna Store</h3>
           <p style="margin: 0 0 8px; color: var(--muted);">2090 Harvey Ave, Kelowna, BC</p>
+          <p style="margin: 0; font-weight: 500;">Hours: 7:00 AM – 11:00 PM Daily</p>
+        </div>
+
+        <div class="location-card">
+          <h3>Downtown Kelowna Store</h3>
+          <p style="margin: 0 0 8px; color: var(--muted);">1560 Pandosy Street, Kelowna, BC V1Y 1P4</p>
           <p style="margin: 0; font-weight: 500;">Hours: 7:00 AM – 11:00 PM Daily</p>
         </div>
 
@@ -170,6 +177,7 @@
     <div>
       <p style="margin:0; color:var(--muted); font-size:14px; line-height: 1.6;">
         <strong>Kelowna:</strong> 2090 Harvey Ave (7am–11pm)<br>
+        <strong>Downtown Kelowna:</strong> 1560 Pandosy Street, V1Y 1P4 (7am–11pm)<br>
         <strong>West Kelowna:</strong> 1785 Ross Rd (8am–10pm)
       </p>
     </div>
@@ -185,11 +193,4 @@
   </div>
   <div class="cart-items" id="cart-items"></div>
   <div class="cart-footer">
-    <div class="cart-total"><span>Total</span><span id="cart-total-amount">$0.00</span></div>
-    <button class="btn btn-primary btn-block" id="checkout-btn">Request Order by Email</button>
-  </div>
-</div>
-
-<script src="assets/js/main.js"></script>
-</body>
-</html>
+    <div class="cart-total"><span>Total</span>
