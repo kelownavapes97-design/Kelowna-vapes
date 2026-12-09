@@ -80,7 +80,8 @@
     <h2>Are you 19 or older?</h2>
     <p>You must be of legal age in British Columbia to enter this site.</p>
     <div class="age-actions">
-      <button class="btn btn-primary" id="age-enter">Yes, I'm 19+</button>
+    <button type="button" class="btn btn-primary" id="age-enter" onclick="try{localStorage.setItem('age_verified','true');}catch(e){}document.getElementById('age-gate').style.display='none';">Yes, I'm 19+</button>
+
       <button class="btn btn-outline" id="age-leave">No, exit</button>
     </div>
   </div>
