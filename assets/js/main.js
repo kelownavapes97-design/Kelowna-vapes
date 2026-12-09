@@ -15,13 +15,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const ageEnter = document.getElementById('age-enter');
   const ageLeave = document.getElementById('age-leave');
 
-  if (localStorage.getItem('age_verified') === 'true') {
-    if (ageGate) ageGate.style.display = 'none';
+  let isVerified = false;
+  try {
+    isVerified = localStorage.getItem('age_verified') === 'true';
+  } catch (e) {
+    isVerified = false;
+  }
+
+  if (isVerified && ageGate) {
+    ageGate.style.display = 'none';
   }
 
   if (ageEnter) {
     ageEnter.addEventListener('click', () => {
-      localStorage.setItem('age_verified', 'true');
+      try {
+        localStorage.setItem('age_verified', 'true');
+      } catch (e) {}
       if (ageGate) ageGate.style.display = 'none';
     });
   }
@@ -55,3 +64,4 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+
